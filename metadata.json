@@ -1,0 +1,8 @@
+{
+  "name": "Animistia Studios",
+  "description": "Browser-based 3D animation studio with keyframe timeline, PBR viewport, GLB import, and AI Director assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
