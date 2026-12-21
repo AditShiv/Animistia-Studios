@@ -25,7 +25,7 @@ jobs:
           java-version: 17
 
       - name: Install web dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build web app
         run: npm run build
@@ -33,7 +33,7 @@ jobs:
       - name: Initialize Capacitor if android/ is missing
         run: |
           if [ ! -d "android" ]; then
-            npm install @capacitor/core @capacitor/cli @capacitor/android
+            npm install --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
             npx cap init "Animistia Studios" "com.animistia.studios" --web-dir=dist
             npx cap add android
           fi
