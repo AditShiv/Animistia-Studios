@@ -34,7 +34,14 @@ jobs:
         run: |
           if [ ! -d "android" ]; then
             npm install --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
-            npx cap init "Animistia Studios" "com.animistia.studios" --web-dir=dist
+            rm -f capacitor.config.ts
+            cat <<'EOF' > capacitor.config.json
+          {
+            "appId": "com.animistia.studios",
+            "appName": "Animistia Studios",
+            "webDir": "dist"
+          }
+          EOF
             npx cap add android
           fi
 
